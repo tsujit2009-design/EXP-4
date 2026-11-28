@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** |SUJIT T | **Reg. No.:** |26001176 | **Batch / Section:** |2026-30||
+| **Name:** |T SUJIT| **Reg. No.:** |26001176 | **Batch / Section:** |2026-30||
 
 ---
 
